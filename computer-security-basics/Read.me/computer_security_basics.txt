@@ -1,0 +1,28 @@
+ Windows 10 Security Basics Lab
+
+Overview:
+Hands-on lab demonstrating core Windows 10 security controls from a local administrator perspective. Focused on securing users, systems, and data using built-in Windows tools and security best practices.
+
+ What I Did:
+
+- Enforced secure password policies (length, complexity, history)
+- Verified Windows Defender Firewall protection
+- Configured browser security controls in Microsoft Edge
+- Managed local users and permissions (least privilege)
+- Validated Windows Defender malware protection
+- Protected data using Encrypted File System (EFS)
+- Confirmed automatic system updates are enabled
+
+ Environments;
+
+- OS: Windows 10  
+- Role: Local Administrator  
+- Tools: Local Security Policy, Windows Defender, Windows Firewall, Microsoft Edge
+
+ Key Takeaways: 
+- Security is layered and policy-driven
+- Built-in Windows tools provide strong baseline protection
+- Least privilege and encryption reduce risk
+
+ Screenshots are available in the `screenshots/` folder.
+
